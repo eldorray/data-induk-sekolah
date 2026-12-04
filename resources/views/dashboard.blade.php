@@ -143,6 +143,8 @@
             </section>
         </div>
 
+        <livewire:dashboard-statistik-siswa />
+
         {{-- Aksi cepat --}}
         <section class="bg-white rounded-xl border border-gray-900/[0.08] overflow-hidden">
             <h3 class="px-6 pt-5 pb-3 text-base font-medium text-gray-900">Buka cepat</h3>
