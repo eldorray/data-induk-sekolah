@@ -19,6 +19,7 @@ use App\Livewire\Auth\ForgotPassword;
 use App\Livewire\Auth\Login;
 use App\Livewire\Auth\ResetPassword;
 use App\Livewire\CocokkanEmisSiswa;
+use App\Livewire\DataBermasalahSiswa;
 use App\Livewire\GuruMiManagement;
 use App\Livewire\GuruSmpManagement;
 use App\Livewire\KuitansiBosManagement;
@@ -292,6 +293,11 @@ Route::get('tracer-alumni-management', TracerAlumniManagement::class)
 Route::get('cocokkan-emis', CocokkanEmisSiswa::class)
     ->middleware(['auth', 'role:admin'])
     ->name('cocokkan-emis.index');
+
+// Daftar siswa dengan NISN/NIK/tanggal lahir bermasalah (admin only)
+Route::get('data-bermasalah', DataBermasalahSiswa::class)
+    ->middleware(['auth', 'role:admin'])
+    ->name('data-bermasalah.index');
 
 // Validasi Data Siswa dari wali kelas (admin only)
 Route::get('validasi-data-siswa', ValidasiDataSiswaManagement::class)
