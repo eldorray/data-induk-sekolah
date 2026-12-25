@@ -37,7 +37,7 @@
                     Data induk MI dan SMP
                 </h1>
                 <p class="text-base leading-7 text-[#5e554a]">
-                    Siswa, guru, surat dinas, SK, dan laporan BOS dalam satu tempat.
+                    Siswa, guru, surat dinas, dan SK dalam satu tempat.
                 </p>
             </div>
             <p class="text-[13px] text-[#7b7266]">Khusus penggunaan internal</p>

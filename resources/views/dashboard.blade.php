@@ -46,7 +46,6 @@
         ['label' => 'Siswa SMP', 'route' => 'siswa-smp.index'],
         ['label' => 'Surat keterangan aktif', 'route' => 'surat-aktif.index'],
         ['label' => 'Mutasi siswa', 'route' => 'mutasi.index'],
-        ['label' => 'Kuitansi BOS', 'route' => 'kuitansi-bos.index'],
         ['label' => 'Surat universal', 'route' => 'surat-universal.index'],
     ];
 @endphp

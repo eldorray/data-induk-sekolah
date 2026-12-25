@@ -1,8 +1,6 @@
 <?php
 
 use App\Http\Controllers\AbsensiInsentifController;
-use App\Http\Controllers\KuitansiController;
-use App\Http\Controllers\LpjBosController;
 use App\Http\Controllers\LpjInsentifController;
 use App\Http\Controllers\MutasiSiswaController;
 use App\Http\Controllers\NilaiIjazahController;
@@ -22,10 +20,7 @@ use App\Livewire\CocokkanEmisSiswa;
 use App\Livewire\DataBermasalahSiswa;
 use App\Livewire\GuruMiManagement;
 use App\Livewire\GuruSmpManagement;
-use App\Livewire\KuitansiBosManagement;
 use App\Livewire\LicenseManagement;
-use App\Livewire\LpjBosDetail;
-use App\Livewire\LpjBosManagement;
 use App\Livewire\LpjInsentifDetail;
 use App\Livewire\LpjInsentifManagement;
 use App\Livewire\MapelMiManagement;
@@ -135,39 +130,6 @@ Route::get('surat-rekap-pkh', SuratRekapPkhManagement::class)
 Route::get('surat-rekap-pkh/{id}/print', [SuratRekapPkhController::class, 'printPdf'])
     ->middleware(['auth', 'role:admin'])
     ->name('surat-rekap-pkh.print');
-
-// Kuitansi / Bukti Pembayaran BOS
-Route::get('kuitansi-bos', KuitansiBosManagement::class)
-    ->middleware(['auth', 'role:admin'])
-    ->name('kuitansi-bos.index');
-
-Route::get('kuitansi-bos/cetak-terpilih', [KuitansiController::class, 'printSelected'])
-    ->middleware(['auth', 'role:admin'])
-    ->name('kuitansi-bos.print-selected');
-
-Route::get('kuitansi-bos/{id}/print', [KuitansiController::class, 'printPdf'])
-    ->whereNumber('id')
-    ->middleware(['auth', 'role:admin'])
-    ->name('kuitansi-bos.print');
-
-// LPJ BOS
-Route::get('lpj-bos', LpjBosManagement::class)
-    ->middleware(['auth', 'role:admin'])
-    ->name('lpj-bos.index');
-
-Route::get('lpj-bos/print-rekap', [LpjBosController::class, 'printRekap'])
-    ->middleware(['auth', 'role:admin'])
-    ->name('lpj-bos.print-rekap');
-
-Route::get('lpj-bos/{lpj}', LpjBosDetail::class)
-    ->whereNumber('lpj')
-    ->middleware(['auth', 'role:admin'])
-    ->name('lpj-bos.show');
-
-Route::get('lpj-bos/{id}/print', [LpjBosController::class, 'printPdf'])
-    ->whereNumber('id')
-    ->middleware(['auth', 'role:admin'])
-    ->name('lpj-bos.print');
 
 // LPJ Insentif
 Route::get('lpj-insentif', LpjInsentifManagement::class)

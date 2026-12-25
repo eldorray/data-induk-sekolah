@@ -40,7 +40,7 @@
                         Buku induk dan administrasi sekolah, tertata dalam satu portal
                     </h1>
                     <p class="text-lg leading-7 text-[#5e554a] max-w-xl">
-                        Data siswa dan guru, surat dinas, SK, serta kuitansi dan LPJ BOS untuk MI dan SMP.
+                        Data siswa dan guru, surat dinas, dan SK untuk MI dan SMP.
                         Akses khusus tata usaha dan guru.
                     </p>
                     <div class="pt-2">
