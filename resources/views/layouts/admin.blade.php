@@ -37,7 +37,6 @@
         'award' => '<circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/>',
         'file' => '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/>',
         'pen' => '<path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
-        'receipt' => '<path d="M4 2v20l3-2 3 2 3-2 3 2 3-2 1 1V2l-1 1-3-2-3 2-3-2-3 2z"/><path d="M8 8h8M8 12h8M8 16h5"/>',
         'clipboard' => '<rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4"/>',
         'history' => '<path d="M3 12a9 9 0 1 0 9-9M3 4v5h5"/><path d="M12 7v5l3 2"/>',
         'shield' => '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
@@ -66,7 +65,8 @@
                 ]],
                 ['label' => 'Nilai ijazah kelas 6', 'route' => 'nilai-ijazah.index', 'match' => ['nilai-ijazah.*'], 'icon' => 'cap', 'admin' => false],
                 ['label' => 'Cocokkan dengan EMIS', 'route' => 'cocokkan-emis.index', 'match' => ['cocokkan-emis.*'], 'icon' => 'check', 'admin' => true],
-                ['label' => 'Validasi data siswa', 'route' => 'validasi-data-siswa.index', 'match' => ['validasi-data-siswa.index'], 'icon' => 'check', 'admin' => true],
+                ['label' => 'Data bermasalah', 'route' => 'data-bermasalah.index', 'match' => ['data-bermasalah.*'], 'icon' => 'check', 'admin' => true],
+                ['label' => 'Validasi data siswa','route' => 'validasi-data-siswa.index', 'match' => ['validasi-data-siswa.index'], 'icon' => 'check', 'admin' => true],
             ],
         ],
         [
@@ -89,10 +89,6 @@
                     ['label' => 'Insentif', 'route' => 'surat-pernyataan-insentif.index', 'match' => ['surat-pernyataan-insentif.*']],
                     ['label' => 'Tangcer', 'route' => 'surat-pernyataan-tangcer.index', 'match' => ['surat-pernyataan-tangcer.*']],
                     ['label' => 'Rombel', 'route' => 'surat-pernyataan-rombel.index', 'match' => ['surat-pernyataan-rombel.*']],
-                ]],
-                ['label' => 'BOS', 'icon' => 'receipt', 'admin' => true, 'children' => [
-                    ['label' => 'Kuitansi BOS', 'route' => 'kuitansi-bos.index', 'match' => ['kuitansi-bos.*']],
-                    ['label' => 'LPJ BOS', 'route' => 'lpj-bos.index', 'match' => ['lpj-bos.*']],
                 ]],
                 ['label' => 'LPJ insentif', 'icon' => 'clipboard', 'admin' => true, 'children' => [
                     ['label' => 'LPJ insentif', 'route' => 'lpj-insentif.index', 'match' => ['lpj-insentif.*']],

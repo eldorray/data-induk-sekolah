@@ -8,6 +8,7 @@ use App\Imports\SiswaSmpImport;
 use App\Livewire\Concerns\GeneratesNomorInduk;
 use App\Models\SiswaSmp;
 use Illuminate\Validation\Rule;
+use Livewire\Attributes\Url;
 use Livewire\Component;
 use Livewire\WithFileUploads;
 use Livewire\WithPagination;
@@ -18,6 +19,7 @@ class SiswaSmpManagement extends Component
     use GeneratesNomorInduk, WithFileUploads, WithPagination;
 
     // Search and filter
+    #[Url]
     public string $search = '';
 
     public string $sortField = 'nama_lengkap';
